@@ -20,7 +20,7 @@
  */
 window.FRITOS = {
   // URL de la aplicación web de Google Apps Script (README, paso 3)
-  API_URL: "PEGA_AQUI_LA_URL_DE_APPS_SCRIPT",
+  API_URL: "https://script.google.com/macros/s/AKfycbzmoXcuw0as9arPZx9WAhe5_PAY34O34TZZKdY28Qd9bIcrJEzIrNBi7FplrxjW0HIrqg/exec",
 
   puntos: ["Bloque 19", "Piscina"],
 
